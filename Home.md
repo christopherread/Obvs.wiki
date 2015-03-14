@@ -12,4 +12,4 @@ Obvs currently supports two transports, [ActiveMQ](https://github.com/inter8ecti
 
 ## Serialization
 
-Obvs supports multiple serialization formats, in including JSON, XML, and ProtoBuf. You can find the code [here](https://github.com/inter8ection/Obvs.Serialization). It can also be easily extended by implementing your own custom serializers.
+Obvs supports multiple serialization formats, including JSON, XML, and ProtoBuf. You can find the code [here](https://github.com/inter8ection/Obvs.Serialization). It can also be easily extended by implementing your own custom serializers.

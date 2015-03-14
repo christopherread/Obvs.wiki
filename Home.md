@@ -6,7 +6,7 @@ To use Obvs you must choose two things:
 
 ## Transports
 
-Obvs currently supports two transports, [ActiveMQ](https://github.com/inter8ection/Obvs.ActiveMQ)and [NetMQ](https://github.com/inter8ection/Obvs.NetMQ).
+Obvs currently supports two transports, [ActiveMQ](https://github.com/inter8ection/Obvs.ActiveMQ) and [NetMQ](https://github.com/inter8ection/Obvs.NetMQ).
 
 ## Serialization
 

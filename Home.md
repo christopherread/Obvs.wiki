@@ -1,8 +1,8 @@
 ## Getting Started
 
 To use Obvs you must choose two things:
-* a transport across which to send the messages
-* a serialization format for your messages
+* a transport across which to send the messages, e.g. ActiveMQ
+* a serialization format for your messages, e.g. JSON
 
 All packages can be installed from [NuGet.org](https://www.nuget.org/packages?q=obvs) with CI builds hosted on [MyGet.org](https://www.myget.org/feed/Packages/inter8ection).
 

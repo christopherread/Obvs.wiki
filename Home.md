@@ -1,4 +1,4 @@
-## Using Obvs
+## Getting Started
 
 To use Obvs you must choose two things:
 * a transport across which to send the messages

@@ -8,7 +8,7 @@ All packages can be installed from [NuGet.org](https://www.nuget.org/packages?q=
 
 ## Transports
 
-Obvs currently supports two transports, [ActiveMQ](https://github.com/inter8ection/Obvs.ActiveMQ) and [NetMQ](https://github.com/inter8ection/Obvs.NetMQ).
+Obvs currently supports [ActiveMQ](https://github.com/inter8ection/Obvs.ActiveMQ), [NetMQ](https://github.com/inter8ection/Obvs.NetMQ), and [RabbitMQ](https://github.com/inter8ection/Obvs.RabbitMQ)
 
 ## Serialization
 

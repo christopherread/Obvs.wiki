@@ -1,3 +1,15 @@
+## Updates/Roadmap
+
+### 5.X _incomplete_
+* .NET Standard support
+
+### 4.X _released_
+* New .csproj format to support .NET Core/Standard in the future.
+* Replaces old Rx-* packages with System.Reactive.* packages
+
+### 3.X
+* Legacy
+
 ## Getting Started
 
 To use Obvs you must choose two things:
